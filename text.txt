@@ -1,0 +1,51 @@
+/*
+🧩 Project: Simple User CRUD API (Structured)
+🎯 Features
+
+GET /users
+GET /users/:id
+POST /users
+PUT /users/:id
+DELETE /users/:id
+
+With:
+
+Router
+Controller
+Async wrapper
+Error handler
+
+Clean folder structure
+
+🏗 Step 1: Project Structure
+
+First, create this structure:
+
+project/
+ ├─ src/
+ │   ├─ routes/
+ │   ├─ controllers/
+ │   ├─ middlewares/
+ │   ├─ utils/
+ │   ├─ app.js
+ ├─ server.js
+ ├─ package.json
+
+🎯 Your Task Now:
+Initialize Node project
+Install express
+Create server.js
+Create app.js
+Start basic server
+
+Don’t write any routes yet.
+
+When done, tell me:
+Step 1 done
+Then we move to:
+
+➡ Step 2: Basic routing setup
+➡ Step 3: Controller creation
+➡ Step 4: Error handling
+➡ Step 5: Async wrapper
+ */
