@@ -1,10 +1,22 @@
 const errorMiddleware = (err, req, res, next) => {
-    // console.error(err.stack)
-    const status = err.status || 500;
+    if (err.name === "ValidationError" || err.name == "custom") {
+        const errors = {};
 
-    res.status(status).json({
-        status: status,
-        message: err.message || "Internal Server Error"
+        for (let field in err.errors) {
+            errors[field] = err.errors[field].message;
+        }
+
+        return res.status(400).json({
+            success: false,
+            message: "Validation failed",
+            errors
+        })
+    }
+
+
+    res.status(err.status || 500).json({
+        success: "false",
+        message: err.message || "Internal Server Error",
     });
 }
 
